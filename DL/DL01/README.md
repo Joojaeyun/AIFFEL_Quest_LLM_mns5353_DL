@@ -9,13 +9,18 @@
         - 중요! 해당 조건을 만족하는 부분을 캡쳐해 근거로 첨부
 ```
 프로젝트 1 결과물입니다. 손실함수 MSE 값 3000이하인 2880으로 도달하여 완성되어있습니다.
-<img width="669" height="747" alt="image" src="https://github.com/user-attachments/assets/cc9a7618-ec2e-428f-9899-fee4008724e8" />
+
 
 프로젝트 2 결과물입니다. 예측정확도 RMSE 값 150이하인 110으로 도달하여 완성되어있습니다.
-<img width="1387" height="1050" alt="image" src="https://github.com/user-attachments/assets/9f8ad915-0ce0-48de-b7d6-4e3a409be173" />
+
 
 
 ```
+프로젝트 1
+<img width="669" height="747" alt="image" src="https://github.com/user-attachments/assets/cc9a7618-ec2e-428f-9899-fee4008724e8" />
+프로젝트 2
+<img width="1387" height="1050" alt="image" src="https://github.com/user-attachments/assets/9f8ad915-0ce0-48de-b7d6-4e3a409be173" />
+
 - [ ]  **2. 전체 코드에서 가장 핵심적이거나 가장 복잡하고 이해하기 어려운 부분에 작성된 
 주석 또는 doc string을 보고 해당 코드가 잘 이해되었나요?**
     - 해당 코드 블럭을 왜 핵심적이라고 생각하는지 확인
@@ -28,9 +33,11 @@
 프로젝트 2에선 시각화 표에서 여러 범주를 늘려 다양한 시각화를 보여준 결과값이 인상적이였다.
 
 또한 수정된 데이터에서 주석을 넣어 어떤 부분이 생각이들어 값을 얻기위해 수정을하고 데이터를 편집하였는지 묘사되어 코드에 대한 설명이 이해가 되었습니다.
-<img width="1393" height="249" alt="image" src="https://github.com/user-attachments/assets/fad3af22-6bca-4717-97e4-c61c78da4f43" />
 
 ```
+프로젝트 2
+<img width="1393" height="249" alt="image" src="https://github.com/user-attachments/assets/fad3af22-6bca-4717-97e4-c61c78da4f43" />
+
 - [ ]  **3. 에러가 난 부분을 디버깅하여 문제를 해결한 기록을 남겼거나
 새로운 시도 또는 추가 실험을 수행해봤나요?**
     - 문제 원인 및 해결 과정을 잘 기록하였는지 확인
@@ -58,13 +65,11 @@
         - 중요! 잘 작성되었다고 생각되는 부분을 캡쳐해 근거로 첨부
 ```
 코드는 간단하였고 수정한 부분도 이해하기 쉬운설명으로 풀어서 효율적이였습니다.
-
+저와 비슷한 부분의 내용이 있었지만 다른 시각화와 제가 못본 부분이 있어서 더 나은 내용을 볼수있어서 좋았습니다.
 
 
 ```
 # 회고(참고 링크 및 코드 개선)
 ```
-# 리뷰어의 회고를 작성합니다.
-# 코드 리뷰 시 참고한 링크가 있다면 링크와 간략한 설명을 첨부합니다.
-# 코드 리뷰를 통해 개선한 코드가 있다면 코드와 간략한 설명을 첨부합니다.
+
 ```
